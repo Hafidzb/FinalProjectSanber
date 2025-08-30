@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"juna-recipe","appId":"1:898183643736:android:5cbcb27eab9032794d402d","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"juna-recipe","configurations":{"android":"1:898183643736:android:5cbcb27eab9032794d402d","ios":"1:898183643736:ios:3bb81215b0025dec4d402d"}}}}}}

@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "898183643736",
+    "project_id": "juna-recipe",
+    "storage_bucket": "juna-recipe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:898183643736:android:5cbcb27eab9032794d402d",
+        "android_client_info": {
+          "package_name": "com.example.junarecipe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDd_uTJ_5PVnLkWJu_ZCGVXlmV-ROl6Zvw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:898183643736:android:87736622a3b937d14d402d",
+        "android_client_info": {
+          "package_name": "com.junarecipe.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDd_uTJ_5PVnLkWJu_ZCGVXlmV-ROl6Zvw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
